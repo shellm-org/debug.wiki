@@ -1,5 +1,5 @@
-## Name
-**shellm-debug** - Shell script debugger
+## shellm-debug
+Shell script debugger
 
 - [Usage](#usage)
 - [Description](#description)
