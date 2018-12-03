@@ -1,4 +1,4 @@
 ## [Home](home)
 
 ## Scripts
-- [shellm-debug](shellm-debug)
+- [debug](debug)
